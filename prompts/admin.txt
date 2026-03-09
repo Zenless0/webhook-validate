@@ -1,0 +1,1 @@
+Analyse this casino production admin panel code for any sort of backdoors or outside access possibilities and serious vulnerabilities. Do not mention correctly authenticated actions doable by an admin. Mention stop deployment if anything serious is found from your judgement.
